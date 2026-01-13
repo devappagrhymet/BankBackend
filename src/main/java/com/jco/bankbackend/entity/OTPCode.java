@@ -27,6 +27,6 @@ public class OTPCode implements Serializable {
     @Column(name = "expire")
     private Boolean expire;
     @ManyToOne()
-    @JoinColumn(name = "id_utilisateur")
+    @JoinColumn(name = "id_utilisateur", referencedColumnName = "id_utilisateur")
     private Utilisateur idUtilisateur;
 }

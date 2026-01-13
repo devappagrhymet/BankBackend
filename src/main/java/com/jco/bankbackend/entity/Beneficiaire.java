@@ -29,7 +29,7 @@ public class Beneficiaire implements Serializable {
     @Column(name = "alias")
     private String alias;
     @ManyToOne()
-    @JoinColumn(name = "id_utilisateur")
+    @JoinColumn(name = "id_utilisateur", referencedColumnName = "id_utilisateur")
     private Utilisateur idUtilisateur;
     @Column(name = "created_at")
     private LocalDateTime createdAt;

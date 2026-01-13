@@ -29,6 +29,6 @@ public class AuditLog implements Serializable {
     @Column(name = "canal_audit_log")
     private CanalNotification canal;
     @ManyToOne()
-    @JoinColumn(name = "id_utilisateur")
+    @JoinColumn(name = "id_utilisateur", referencedColumnName = "id_utilisateur")
     private Utilisateur idUtilisateur;
 }

@@ -40,10 +40,10 @@ public class Transaction implements Serializable {
     @Column(name = "reference_transaction")
     private String referenceTransaction;
     @ManyToOne
-    @JoinColumn(name = "id_compte_bancaire")
+    @JoinColumn(name = "id_compte_bancaire_source", referencedColumnName = "id_compte_bancaire")
     private CompteBancaire idCompteBancaireSource;
     @ManyToOne
-    @JoinColumn(name = "id_compte_bancaire")
+    @JoinColumn(name = "id_compte_bancaire_destination", referencedColumnName = "id_compte_bancaire")
     private CompteBancaire idCompteBancaireDestination;
     @Column(name = "created_at")
     private LocalDateTime createdAt;

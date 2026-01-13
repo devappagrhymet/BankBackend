@@ -26,7 +26,7 @@ public class RefreshToken implements Serializable {
     @Column(name = "revoked")
     private Boolean revoked;
     @ManyToOne()
-    @JoinColumn(name = "id_utilisateur")
+    @JoinColumn(name = "id_utilisateur", referencedColumnName = "id_utilisateur")
     private Utilisateur utilisateur;
     @Column(name = "created_at")
     private LocalDateTime createdAt;

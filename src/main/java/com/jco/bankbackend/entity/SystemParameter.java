@@ -2,11 +2,16 @@ package com.jco.bankbackend.entity;
 
 import com.jco.bankbackend.enumeration.Device;
 import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
 
 import java.io.Serializable;
 import java.time.LocalDateTime;
 import java.util.Date;
-
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 @Entity(name = "bbanking_system_parameter")
 public class SystemParameter implements Serializable {
     @Id

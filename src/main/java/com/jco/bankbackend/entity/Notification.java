@@ -28,6 +28,6 @@ public class Notification implements Serializable {
     @Column(name = "statut_lecture")
     private StatutLecture statutLecture;
     @ManyToOne()
-    @JoinColumn(name = "id_utilisateur")
+    @JoinColumn(name = "id_utilisateur", referencedColumnName = "id_utilisateur")
     private Utilisateur idUtilisateur;
 }

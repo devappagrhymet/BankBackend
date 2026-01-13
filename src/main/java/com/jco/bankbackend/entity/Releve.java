@@ -35,9 +35,8 @@ public class Releve implements Serializable {
     @Column(name = "chemin_fichier")
     private String cheminFichier;
     @ManyToOne
-    @JoinColumn(name = "id_compte_bancaire")
+    @JoinColumn(name = "id_compte_bancaire", referencedColumnName = "id_compte_bancaire")
     private CompteBancaire idCompteBancaire;
-
     @Column(name = "created_at")
     private LocalDateTime createdAt;
     @Column(name = "updated_at")

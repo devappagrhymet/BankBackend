@@ -26,7 +26,7 @@ public class PasswordResetToken implements Serializable {
     @Column(name = "used")
     private Boolean used;
     @ManyToOne()
-    @JoinColumn(name = "id_utilisateur")
+    @JoinColumn(name = "id_utilisateur", referencedColumnName = "id_utilisateur")
     private Utilisateur idUtilisateur;
     @Column(name = "created_at")
     private LocalDateTime createdAt;
